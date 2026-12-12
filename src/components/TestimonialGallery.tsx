@@ -71,7 +71,7 @@ const TestimonialGallery: React.FC<Props> = ({ brand = 'velmora', videoIndexes, 
           </div>
 
           <div className={compact ? "flex flex-nowrap justify-start gap-3 overflow-x-auto pb-4 sm:gap-5 2xl:justify-center" : "flex flex-wrap justify-center gap-3 sm:gap-5"}>
-            {videos.map((video, index) => (
+            {videos.map((video) => (
               <button key={video.src} type="button" onClick={() => setActiveVideo(video)} aria-label={`Assistir ${video.label} da ${brandName}`} className={`group relative aspect-[9/16] overflow-hidden border-white bg-[#dcefe9] text-left shadow-[0_12px_28px_rgba(29,91,80,0.16)] outline-none transition duration-300 hover:-translate-y-1 hover:shadow-[0_18px_34px_rgba(29,91,80,0.22)] focus-visible:ring-4 focus-visible:ring-[#168f82]/60 ${compact ? 'w-[105px] shrink-0 max-w-[130px] rounded-[12px] border-2 sm:w-[120px] lg:w-[130px]' : 'w-[calc(50%-0.375rem)] max-w-[260px] rounded-[22px] border-[5px] sm:w-[calc(33.333%-0.85rem)] lg:w-[calc(25%-0.95rem)]'}`}>
                 <video src={getVideoUrl(video.src)} muted playsInline preload="metadata" aria-hidden="true" tabIndex={-1} onLoadedMetadata={(event) => positionPreviewFrame(event.currentTarget)} className="pointer-events-none absolute inset-0 h-full w-full object-cover transition duration-500 group-hover:scale-[1.025]" />
                 <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#092f29]/45 via-transparent to-white/5" />
