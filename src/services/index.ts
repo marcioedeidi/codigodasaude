@@ -1,2 +1,2 @@
-export { saveContact, getContacts, deleteContact, supabase } from './supabaseClient'
+export { saveContact, retryPendingLead } from './supabaseClient'
 export { apiGet, apiPost, apiPut, apiDelete, ApiError } from './api'
