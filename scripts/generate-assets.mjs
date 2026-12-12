@@ -47,3 +47,8 @@ for (const asset of chunkedAssets) {
   await writeFile(path.join(outputDir, asset.target), buffer)
   console.log(`Gerado: ${asset.target} (${buffer.length} bytes)`)
 }
+
+// Gerar também as artes usadas na página inicial e na esteira Velmora.
+// Os scripts originais validam o tamanho e o SHA-256 antes de gravar.
+await import('./build-hero-final-clean-v3.mjs')
+await import('./build-produtos-page.mjs')
