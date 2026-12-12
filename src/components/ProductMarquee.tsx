@@ -33,7 +33,9 @@ const ProductMarquee: React.FC<{ displayOnly?: boolean }> = ({ displayOnly = fal
     <section className="w-full overflow-hidden bg-[linear-gradient(180deg,#e8f8f4_0%,#d2f0ea_100%)] py-8 md:py-10" aria-label="Conheça nossos produtos">
       <div className="mx-auto mb-5 flex w-full max-w-[1420px] items-end justify-between gap-4 px-4 sm:px-6">
         <div>
-          <p className="text-sm font-black uppercase tracking-[0.18em] text-[#158b80]">Código da Saúde</p>
+          {displayOnly && (
+            <p className="text-sm font-black uppercase tracking-[0.18em] text-[#158b80]">Código da Saúde</p>
+          )}
           <h2 className="mt-1 font-serif text-2xl font-bold text-[#10372f] sm:text-3xl md:text-4xl">Conheça nossas soluções</h2>
         </div>
         {!displayOnly && (
