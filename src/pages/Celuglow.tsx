@@ -14,6 +14,16 @@ const Celuglow: React.FC = () => {
               draggable={false}
             />
 
+            {/* Corrige somente o valor final do combo 3+3, reaproveitando os algarismos da arte original. */}
+            <svg viewBox="0 0 1960 802" className="pointer-events-none absolute inset-0 h-full w-full" aria-hidden="true">
+              <svg x="1236" y="430" width="32" height="46" viewBox="882 430 32 46" preserveAspectRatio="none" overflow="hidden">
+                <image href={productImage} width="1960" height="802" />
+              </svg>
+              <svg x="1304" y="446" width="19" height="28" viewBox="1203 430 34 46" preserveAspectRatio="none" overflow="hidden">
+                <image href={productImage} width="1960" height="802" />
+              </svg>
+            </svg>
+
             <div className="absolute inset-0">
               <a
                 href="https://pay.hest.com.br/69a2442e-55e8-4afd-8d02-99294059497c"
@@ -27,7 +37,7 @@ const Celuglow: React.FC = () => {
                 href="https://pay.hest.com.br/51518625-b842-47e3-9ae9-9b8409cb7c10"
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="Comprar combo Celuglow 3 mais 3 por R$ 461,50"
+                aria-label="Comprar combo Celuglow 3 mais 3 por R$ 491,40"
                 className="absolute left-[56%] top-[76.5%] h-[7.5%] w-[17.5%] cursor-pointer"
               />
 
