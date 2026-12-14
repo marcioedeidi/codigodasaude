@@ -20,7 +20,11 @@ const CreaGym: React.FC = () => {
               <rect x="1297" y="362" width="139" height="38" fill="url(#creagym-price-bg)" />
               <g fill="#203a35" fontFamily="Arial, Helvetica, sans-serif" fontWeight="700">
                 <text x="1300" y="395" fontSize="24">R$</text>
-                <text x="1333" y="395" fontSize="39" textLength="66" lengthAdjust="spacingAndGlyphs">558</text>
+                <g fill="none" stroke="#203a35" strokeWidth="5.5" strokeLinejoin="round" strokeLinecap="butt">
+                  <path d="M1352 369 H1338 L1335.5 381 Q1340 377 1346 379 Q1353 381 1353 387 Q1353 394 1345 394 Q1338 394 1335 389" />
+                  <path d="M1352 369 H1338 L1335.5 381 Q1340 377 1346 379 Q1353 381 1353 387 Q1353 394 1345 394 Q1338 394 1335 389" transform="translate(22 0)" />
+                </g>
+                <text x="1377" y="395" fontSize="39" textLength="22" lengthAdjust="spacingAndGlyphs">8</text>
                 <text x="1399" y="395" fontSize="23" textLength="33" lengthAdjust="spacingAndGlyphs">,90</text>
               </g>
             </svg>
