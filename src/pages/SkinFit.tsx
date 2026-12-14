@@ -14,7 +14,7 @@ const offers = [
     className: 'left-[61%] top-[73%] h-[5.5%] w-[11%]',
   },
   {
-    label: 'Comprar Skin-Fit Maracujá — 12 Meses — R$ 859,00',
+    label: 'Comprar Skin-Fit Maracujá — 12 Meses — R$ 888,90',
     href: 'https://pay.hest.com.br/f9430999-2ed5-45d9-bbe6-9cfe01b459bf',
     className: 'left-[78.5%] top-[73%] h-[5.5%] w-[12%]',
   },
@@ -26,6 +26,20 @@ const SkinFit: React.FC = () => (
       <div className="mx-auto w-full max-w-[1400px]">
         <div className="relative overflow-hidden rounded-[32px] bg-white shadow-[0_18px_55px_rgba(15,91,82,0.12)]">
           <img src={productImage} alt="Skin-Fit" className="block h-auto w-full object-contain" draggable={false} />
+          {/* Atualiza somente o preço do combo de 12 potes na arte. */}
+          <svg viewBox="0 0 1672 603" className="pointer-events-none absolute inset-0 h-full w-full" aria-hidden="true">
+            <defs>
+              <linearGradient id="skinfit-price-bg" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stopColor="#e5e3e1" />
+                <stop offset="100%" stopColor="#dfe4e0" />
+              </linearGradient>
+            </defs>
+            <rect x="1402" y="306" width="104" height="36" fill="url(#skinfit-price-bg)" />
+            <g fill="#203a35" fontFamily="Arial, Helvetica, sans-serif" fontWeight="700">
+              <text x="1404" y="337" fontSize="36">888</text>
+              <text x="1466" y="337" fontSize="23">,90</text>
+            </g>
+          </svg>
           <div className="pointer-events-none absolute inset-0 z-10 h-full w-full">
             {offers.map((offer) => (
               <a key={offer.href} href={offer.href} target="_blank" rel="noopener noreferrer" aria-label={offer.label} className={`pointer-events-auto absolute cursor-pointer ${offer.className}`} />
