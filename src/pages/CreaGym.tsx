@@ -12,16 +12,16 @@ const CreaGym: React.FC = () => {
             {/* Corrige somente o preço impresso do combo de 6 potes. */}
             <svg viewBox="0 0 1536 722" className="pointer-events-none absolute inset-0 h-full w-full" aria-hidden="true">
               <defs>
-                <linearGradient id="creagym-price-bg" x1="0" y1="0" x2="0" y2="1">
-                  <stop offset="0%" stopColor="#e3e2e0" />
-                  <stop offset="100%" stopColor="#e2e6e3" />
+                <linearGradient id="creagym-price-bg" x1="0%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" stopColor="#e4e4e2" />
+                  <stop offset="100%" stopColor="#e4e6e4" />
                 </linearGradient>
               </defs>
-              <rect x="1297" y="324" width="139" height="38" fill="url(#creagym-price-bg)" />
+              <rect x="1297" y="362" width="139" height="38" fill="url(#creagym-price-bg)" />
               <g fill="#203a35" fontFamily="Arial, Helvetica, sans-serif" fontWeight="700">
-                <text x="1300" y="357" fontSize="24">R$</text>
-                <text x="1333" y="357" fontSize="39" textLength="66" lengthAdjust="spacingAndGlyphs">558</text>
-                <text x="1399" y="357" fontSize="23" textLength="33" lengthAdjust="spacingAndGlyphs">,90</text>
+                <text x="1300" y="395" fontSize="24">R$</text>
+                <text x="1333" y="395" fontSize="39" textLength="66" lengthAdjust="spacingAndGlyphs">558</text>
+                <text x="1399" y="395" fontSize="23" textLength="33" lengthAdjust="spacingAndGlyphs">,90</text>
               </g>
             </svg>
             <div className="absolute inset-0 pointer-events-none">
