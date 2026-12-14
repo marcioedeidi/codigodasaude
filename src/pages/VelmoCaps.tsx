@@ -15,6 +15,13 @@ const VelmoCaps: React.FC = () => {
         <div className="mx-auto w-full max-w-[1400px]">
           <div className="relative overflow-hidden rounded-[32px] bg-white shadow-[0_18px_55px_rgba(15,91,82,0.12)]">
             <img src={productImage} alt="Velmo Caps" className="block h-auto w-full object-contain" draggable={false} />
+            {/* Corrige os centavos da primeira oferta para R$ 197,90,
+                reutilizando o algarismo 9 da própria arte. */}
+            <svg viewBox="0 0 1529 544" className="pointer-events-none absolute inset-0 h-full w-full" aria-hidden="true">
+              <svg x="744" y="268" width="15" height="19" viewBox="695 258 23 29" preserveAspectRatio="none" overflow="hidden">
+                <image href={productImage} width="1529" height="544" />
+              </svg>
+            </svg>
             <div className="pointer-events-none absolute inset-0 z-10 h-full w-full">
               {offers.map((offer) => (
                 <a key={offer.href} href={offer.href} target="_blank" rel="noopener noreferrer" aria-label={offer.label} className={`pointer-events-auto absolute cursor-pointer ${offer.className}`} />
